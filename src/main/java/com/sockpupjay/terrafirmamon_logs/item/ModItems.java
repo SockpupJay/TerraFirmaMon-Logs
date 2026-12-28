@@ -21,6 +21,16 @@ public class ModItems {
                     ResourceLocation.fromNamespaceAndPath("cobblemon", "saccharine_log"),
                     new Item.Properties()
             ));
+    public static final DeferredItem<Item> STRIPPEDSACCHARINELOG = ITEMS.register("stripped_saccharinelog",
+            () -> new ModdedLogPlacerItem(
+                    ResourceLocation.fromNamespaceAndPath("cobblemon", "stripped_saccharine_log"),
+                    new Item.Properties()
+            ));
+    public static final DeferredItem<Item> STRIPPEDAPRICORNLOG = ITEMS.register("stripped_apricornlog",
+            () -> new ModdedLogPlacerItem(
+                    ResourceLocation.fromNamespaceAndPath("cobblemon", "stripped_apricorn_log"),
+                    new Item.Properties()
+            ));
     public static final DeferredItem<Item> APRICORNLUMBER = ITEMS.register("apricornlumber",
             () -> new Item(new Item.Properties()));
 

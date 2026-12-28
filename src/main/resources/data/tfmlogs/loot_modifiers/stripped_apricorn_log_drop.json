@@ -1,0 +1,10 @@
+{
+  "type": "tfmlogs:add_item",
+  "conditions": [
+    {
+      "condition": "minecraft:block_state_property",
+      "block": "cobblemon:stripped_apricorn_log"
+    }
+  ],
+  "item": "tfmlogs:stripped_apricornlog"
+}

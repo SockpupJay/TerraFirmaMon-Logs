@@ -47,6 +47,8 @@ public class Terrafirmamon_Logs {
             event.accept(ModItems.SACCHARINELOG);
             event.accept(ModItems.APRICORNLUMBER);
             event.accept(ModItems.SACCHARINELUMBER);
+            event.accept(ModItems.STRIPPEDAPRICORNLOG);
+            event.accept(ModItems.STRIPPEDSACCHARINELOG);
         }
     }
 

@@ -2,5 +2,7 @@
   "item.tfmlogs.apricornlog": "Apricorn Log",
   "item.tfmlogs.saccharinelog": "Saccharine Log",
   "item.tfmlogs.apricornlumber": "Apricorn Lumber",
-  "item.tfmlogs.saccharinelumber": "Saccharine Lumber"
+  "item.tfmlogs.saccharinelumber": "Saccharine Lumber",
+  "item.tfmlogs.stripped_saccharinelog": "Stripped Saccharine Log",
+  "item.tfmlogs.stripped_apricornlog": "Stripped Apricorn Log"
 }
