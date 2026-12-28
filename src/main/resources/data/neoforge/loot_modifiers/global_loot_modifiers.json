@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "entries": [
+    "tfmlogs:apricorn_log_drop",
+    "tfmlogs:saccharine_log_drop"
+  ]
+}
